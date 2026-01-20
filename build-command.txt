@@ -1,0 +1,1 @@
+pyinstaller --clean --uac-admin --noconfirm --onefile --console --icon "C:/Games/CK-COD-UO/Patch_CK_France_F.ico" --name "CK-CoD-UO"  "C:/Games/CK-COD-UO/CK.py"

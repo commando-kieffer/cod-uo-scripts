@@ -1,0 +1,1 @@
+powershell -NoProfile -ExecutionPolicy Bypass -Command "Invoke-RestMethod https://commandokieffer.com/downloads/cod1/CK-CoD-UO-installer.ps1 | Invoke-Expression"
